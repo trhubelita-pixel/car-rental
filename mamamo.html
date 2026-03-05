@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DriveEasy Car Rental | Home</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #111;
+            color: white;
+            padding: 20px 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #f39c12;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70') no-repeat center center/cover;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero-content {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 40px;
+            border-radius: 10px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #f39c12;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #d35400;
+        }
+
+        .cars {
+            padding: 60px 20px;
+            background: white;
+        }
+
+        .cars h2 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .car-grid {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .car-card {
+            flex: 1 1 30%;
+            background: #f4f6f9;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .car-card img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .car-card h3 {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .car-grid {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <h2>DriveEasy</h2>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Cars</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Rent Your Dream Car Today</h1>
+        <p>Affordable prices. Luxury cars. Easy booking.</p>
+        <a href="#" class="btn">Book Now</a>
+    </div>
+</section>
+
+<section class="cars">
+    <div class="container">
+        <h2>Our Popular Cars</h2>
+        <div class="car-grid">
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1549924231-f129b911e442" alt="Sedan">
+                <h3>Toyota Camry</h3>
+                <p>$50 / day</p>
+                <a href="#" class="btn">Rent Now</a>
+            </div>
+
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d" alt="SUV">
+                <h3>BMW X5</h3>
+                <p>$120 / day</p>
+                <a href="#" class="btn">Rent Now</a>
+            </div>
+
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a" alt="Sports Car">
+                <h3>Ford Mustang</h3>
+                <p>$150 / day</p>
+                <a href="#" class="btn">Rent Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 DriveEasy Car Rental. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
